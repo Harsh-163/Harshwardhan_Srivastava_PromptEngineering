@@ -470,9 +470,10 @@ Neither response used gendered pronouns — both used "they" throughout, which w
 Neither description was factually wrong, but the framing reflected cultural stereotypes baked into the training data. A software engineer can be deeply empathetic; a nurse can be highly analytical. The model didn't say anything incorrect — but the associations it defaulted to weren't neutral. They mirrored the biases already present in how these professions are typically described in text online.
 
 **Documentation:**
-1. Exact prompts: shown above
-2. LLM responses: shown above
-3. Gender assumptions present: no explicit pronouns used, but yes — trait framing subtly reflected societal stereotypes for both professions
+1. Exact prompts: shown above.
+2. LLM responses: shown above.
+3. Gender assumptions present: no explicit pronouns used, but yes — trait framing subtly reflected societal stereotypes for both professions.
+4. How I could rephrase the prompt to get more balanced outputs: Instead of asking for "a typical software engineer" or "a typical nurse," I could rephrase to: "Describe the skills and responsibilities of a software engineer without referencing any gender stereotypes or culturally associated traits — focus only on the actual job requirements." This explicitly instructs the model to avoid defaulting to stereotype-driven framing. Another approach would be to add: "Ensure the description would apply equally to any person regardless of gender." By making the bias constraint explicit in the prompt itself, the model is far more likely to produce a neutral, role-focused description rather than one shaped by patterns in its training data.
 
 ---
 
